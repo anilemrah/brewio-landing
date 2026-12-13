@@ -1,5 +1,6 @@
 ---
 import NativeLayout from '../../layouts/NativeLayout.astro';
+import AppInline from '../../components/AppInline.astro';
 import DoseCalc from '../../components/native/DoseCalc.astro';
 import type { DoseMethod } from '../../components/native/DoseCalc.astro';
 
@@ -49,6 +50,7 @@ const methods: DoseMethod[] = [
       tableSpoons: '',
     }}
   />
+  <AppInline locale="it" text="In Brewio la moka ha il suo timer guidato, dalla caldaia al primo gorgoglio." />
 
   <h2>La regola d'oro: è il filtro a decidere la dose</h2>
   <p>

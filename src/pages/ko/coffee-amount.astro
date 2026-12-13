@@ -1,5 +1,6 @@
 ---
 import NativeLayout from '../../layouts/NativeLayout.astro';
+import AppInline from '../../components/AppInline.astro';
 import DoseCalc from '../../components/native/DoseCalc.astro';
 import type { DoseMethod } from '../../components/native/DoseCalc.astro';
 
@@ -82,6 +83,7 @@ const methods: DoseMethod[] = [
       tableSpoons: '계량스푼',
     }}
   />
+  <AppInline locale="ko" text="Brewio에서는 한 잔마다 원두, 원두 양, 맛을 기록할 수 있어요." />
 
   <h2>핸드드립 1인분은 원두 15g, 물 225ml</h2>
   <p>

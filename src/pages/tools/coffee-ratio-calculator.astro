@@ -1,5 +1,6 @@
 ---
 import ToolLayout from '../../layouts/ToolLayout.astro';
+import AppInline from '../../components/AppInline.astro';
 import NativeLinks from '../../components/NativeLinks.astro';
 import { BREW_METHODS } from '../../data/brewMethods';
 
@@ -104,6 +105,8 @@ const methodData = methods.map((m) => ({
       <span><strong id="grind-size">Medium-Fine</strong>: <span id="grind-hint">Similar to table salt</span></span>
     </div>
   </div>
+
+  <AppInline text="Brewio uses the same ratios, and keeps every brew with how it tasted." />
 
   <!-- Static reference table: crawlable, and useful without JS -->
   <section class="reference">

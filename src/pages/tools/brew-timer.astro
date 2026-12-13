@@ -1,5 +1,6 @@
 ---
 import ToolLayout from '../../layouts/ToolLayout.astro';
+import AppInline from '../../components/AppInline.astro';
 import { BREW_METHODS, totalTime } from '../../data/brewMethods';
 
 const methods = BREW_METHODS;
@@ -75,6 +76,8 @@ const fmt = (s: number) => {
     <!-- Full step list, always rendered so it is crawlable and useful without JS -->
     <ol class="steps" id="steps"></ol>
   </div>
+
+  <AppInline text="Brewio has the same step-by-step timer, plus a journal for every cup you brew." />
 
   <!-- Static per-method recipes: the real SEO payload on this page -->
   <section class="recipes">

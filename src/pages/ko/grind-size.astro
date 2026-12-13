@@ -1,5 +1,6 @@
 ---
 import NativeLayout from '../../layouts/NativeLayout.astro';
+import AppInline from '../../components/AppInline.astro';
 import GrindConvert from '../../components/native/GrindConvert.astro';
 ---
 
@@ -19,6 +20,7 @@ import GrindConvert from '../../components/native/GrindConvert.astro';
     두 그라인더의 추출 방식별 권장 범위를 기준으로 계산한 추정치예요. 마이크론 단위의 정확한 변환은 아니니,
     변환값으로 한 번 내려 보고 맛을 보면서 1~2클릭씩 조정하세요.
   </p>
+  <AppInline locale="ko" text="Brewio의 '나의 레시피'에는 그라인더 설정까지 함께 저장할 수 있어요." />
 
   <h2>추출 방식별 분쇄도</h2>
   <div class="table-wrap">

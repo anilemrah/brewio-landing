@@ -1,5 +1,6 @@
 ---
 import NativeLayout from '../../layouts/NativeLayout.astro';
+import AppInline from '../../components/AppInline.astro';
 import FourSixCalc from '../../components/native/FourSixCalc.astro';
 
 const doses = [12, 15, 18, 20, 25, 30];
@@ -13,6 +14,7 @@ const doses = [12, 15, 18, 20, 25, 30];
   appNote="계산한 레시피는 Brewio의 '나의 레시피'에 푸어별 단계로 저장할 수 있어요. 추출 중에는 타이머가 다음 푸어를 알려 주니 화면을 보며 붓기만 하면 됩니다. 내린 커피의 맛도 바로 기록할 수 있어요."
 >
   <FourSixCalc locale="ko" />
+  <AppInline locale="ko" text="계산한 레시피를 Brewio에 저장하면, 추출 중에 타이머가 다음 푸어를 알려 줘요." />
 
   <h2>4:6 레시피란?</h2>
   <p>

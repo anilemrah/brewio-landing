@@ -1,5 +1,6 @@
 ---
 import NativeLayout from '../../layouts/NativeLayout.astro';
+import AppInline from '../../components/AppInline.astro';
 import FourSixCalc from '../../components/native/FourSixCalc.astro';
 
 const doses = [12, 15, 18, 20, 25, 30];
@@ -13,6 +14,7 @@ const doses = [12, 15, 18, 20, 25, 30];
   appNote="計算したレシピは、Brewioの「マイレシピ」に投ごとのステップとして保存できます。抽出中はタイマーが次の1投を知らせてくれるので、画面を見ながら注ぐだけ。淹れた一杯の味もそのまま記録できます。"
 >
   <FourSixCalc />
+  <AppInline locale="ja" text="計算したレシピはBrewioに保存でき、抽出中はタイマーが次の1投を知らせてくれます。" />
 
   <h2>46メソッドとは</h2>
   <p>

@@ -1,5 +1,6 @@
 ---
 import ToolLayout from '../../layouts/ToolLayout.astro';
+import AppInline from '../../components/AppInline.astro';
 import { EY } from '../../data/brewMethods';
 
 const cfg = { sweetLow: EY.sweetLow, sweetHigh: EY.sweetHigh, scaleMin: EY.scaleMin, scaleMax: EY.scaleMax, tds: EY.tds };
@@ -79,6 +80,8 @@ const cfg = { sweetLow: EY.sweetLow, sweetHigh: EY.sweetHigh, scaleMin: EY.scale
       EY% = TDS% × beverage weight ÷ dose
     </p>
   </div>
+
+  <AppInline text="Brewio keeps a journal of every brew, so you can see which settings tasted best." />
 
   <section class="reference">
     <h2 class="ref-heading">Reading the numbers</h2>

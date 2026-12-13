@@ -1,5 +1,6 @@
 ---
 import NativeLayout from '../../layouts/NativeLayout.astro';
+import AppInline from '../../components/AppInline.astro';
 import DoseCalc from '../../components/native/DoseCalc.astro';
 import type { DoseMethod } from '../../components/native/DoseCalc.astro';
 
@@ -70,6 +71,7 @@ const methods: DoseMethod[] = [
       tableSpoons: 'Maatschepjes',
     }}
   />
+  <AppInline locale="nl" text="In Brewio hebben het filterapparaat en de french press elk een eigen timer." />
 
   <h2>De vuistregel: 7 gram per kopje</h2>
   <p>

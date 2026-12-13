@@ -1,5 +1,6 @@
 ---
 import NativeLayout from '../../layouts/NativeLayout.astro';
+import AppInline from '../../components/AppInline.astro';
 
 // Comandante and Timemore ranges match the English grind guide. The みるっこ and
 // ナイスカットG dials vary more between units, so they are framed as starting points.
@@ -67,6 +68,8 @@ const grinders = [
     <li><strong>みるっこ・ナイスカットG</strong>は、個体差や刃の状態で同じ数字でも粒の大きさが少しずれます。表の数字を出発点に、味で合わせてください。</li>
     <li>ナイスカットGはカット刃でキリッとした味に、みるっこは臼式の刃でまろやかな味になりやすい、と言われます。</li>
   </ul>
+
+  <AppInline locale="ja" text="Brewioのレシピには、挽き目の設定も一緒に保存できます。" />
 
   <h2>酸っぱい・苦いときの直し方</h2>
   <div class="table-wrap">

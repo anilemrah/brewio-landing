@@ -1,5 +1,6 @@
 ---
 import NativeLayout from '../../layouts/NativeLayout.astro';
+import AppInline from '../../components/AppInline.astro';
 import DoseCalc from '../../components/native/DoseCalc.astro';
 import type { DoseMethod } from '../../components/native/DoseCalc.astro';
 
@@ -69,6 +70,7 @@ const methods: DoseMethod[] = [
       tableSpoons: 'メジャースプーン',
     }}
   />
+  <AppInline locale="ja" text="Brewioなら、淹れた一杯ごとに豆・粉の量・味を記録できます。" />
 
   <h2>1杯＝粉10g・お湯120mlが基本</h2>
   <p>

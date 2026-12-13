@@ -1,5 +1,6 @@
 ---
 import ToolLayout from '../../layouts/ToolLayout.astro';
+import AppInline from '../../components/AppInline.astro';
 import NativeLinks from '../../components/NativeLinks.astro';
 import { BREW_METHODS } from '../../data/brewMethods';
 
@@ -50,6 +51,8 @@ const BANDS = [
       ))}
     </ul>
   </div>
+
+  <AppInline text="Brewio saves your grinder setting with each recipe." />
 
   <!-- Bands -->
   <section class="bands">

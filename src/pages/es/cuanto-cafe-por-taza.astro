@@ -1,5 +1,6 @@
 ---
 import NativeLayout from '../../layouts/NativeLayout.astro';
+import AppInline from '../../components/AppInline.astro';
 import DoseCalc from '../../components/native/DoseCalc.astro';
 import type { DoseMethod } from '../../components/native/DoseCalc.astro';
 
@@ -83,6 +84,7 @@ const methods: DoseMethod[] = [
       tableSpoons: 'Cucharadas',
     }}
   />
+  <AppInline locale="es" text="En Brewio, la cafetera italiana y la prensa francesa tienen su propio temporizador guiado." />
 
   <h2>La regla básica: 7 gramos por taza</h2>
   <p>

@@ -1,5 +1,6 @@
 ---
 import NativeLayout from '../../layouts/NativeLayout.astro';
+import AppInline from '../../components/AppInline.astro';
 import DoseCalc from '../../components/native/DoseCalc.astro';
 import type { DoseMethod } from '../../components/native/DoseCalc.astro';
 
@@ -53,6 +54,7 @@ const methods: DoseMethod[] = [
       tableSpoons: 'Tatlı kaşığı',
     }}
   />
+  <AppInline locale="tr" text="Brewio'da Türk kahvesi için adım adım zamanlayıcı var." />
 
   <h2>Bir fincan Türk kahvesinin ölçüsü</h2>
   <ul>

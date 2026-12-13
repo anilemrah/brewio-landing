@@ -1,5 +1,6 @@
 ---
 import NativeLayout from '../../layouts/NativeLayout.astro';
+import AppInline from '../../components/AppInline.astro';
 import DoseCalc from '../../components/native/DoseCalc.astro';
 import type { DoseMethod } from '../../components/native/DoseCalc.astro';
 
@@ -84,6 +85,7 @@ const methods: DoseMethod[] = [
       tableSpoons: 'Cuillères',
     }}
   />
+  <AppInline locale="fr" text="Dans Brewio, la cafetière à piston et l’italienne ont chacune leur minuteur guidé." />
 
   <h2>La règle de base : 7 grammes par tasse</h2>
   <p>

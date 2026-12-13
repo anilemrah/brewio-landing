@@ -1,5 +1,5 @@
 ---
-import { SITE_URL, OG_IMAGE, APP_STORE_URL, ORGANIZATION, GA_MEASUREMENT_ID } from '../data/site';
+import { SITE_URL, OG_IMAGE, APP_STORE_ID, APP_STORE_URL, ORGANIZATION, GA_MEASUREMENT_ID } from '../data/site';
 import locales from '../data/i18n/locales.json';
 
 interface Props {
@@ -78,6 +78,8 @@ const jsonLd = {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Smart App Banner: Safari on iPhone shows a native "Get" strip for the app -->
+    <meta name="apple-itunes-app" content={`app-id=${APP_STORE_ID}`} />
 
     <!-- Primary SEO -->
     <title>{title}</title>

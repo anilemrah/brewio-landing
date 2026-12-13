@@ -1,5 +1,6 @@
 ---
 import NativeLayout from '../../layouts/NativeLayout.astro';
+import AppInline from '../../components/AppInline.astro';
 import DoseCalc from '../../components/native/DoseCalc.astro';
 import type { DoseMethod } from '../../components/native/DoseCalc.astro';
 
@@ -84,6 +85,7 @@ const methods: DoseMethod[] = [
       tableSpoons: 'Kahvimittoja',
     }}
   />
+  <AppInline locale="fi" text="Brewiossa on omat ajastimet kahvinkeittimelle ja pressopannulle." />
 
   <h2>Nyrkkisääntö: 60 grammaa litraan</h2>
   <p>

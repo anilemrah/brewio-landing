@@ -1,5 +1,6 @@
 ---
 import NativeLayout from '../../layouts/NativeLayout.astro';
+import AppInline from '../../components/AppInline.astro';
 import DoseCalc from '../../components/native/DoseCalc.astro';
 import type { DoseMethod } from '../../components/native/DoseCalc.astro';
 
@@ -76,6 +77,7 @@ const methods: DoseMethod[] = [
       tableSpoons: 'Colheres cheias',
     }}
   />
+  <AppInline locale="pt" text="No Brewio você registra cada café: o pó, a medida, a água e como ficou." />
 
   <h2>A medida certa, em colheres e em gramas</h2>
   <ul>

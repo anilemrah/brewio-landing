@@ -1,5 +1,6 @@
 ---
 import NativeLayout from '../../layouts/NativeLayout.astro';
+import AppInline from '../../components/AppInline.astro';
 import DoseCalc from '../../components/native/DoseCalc.astro';
 import type { DoseMethod } from '../../components/native/DoseCalc.astro';
 
@@ -84,6 +85,7 @@ const methods: DoseMethod[] = [
       tableSpoons: 'Kaffemått',
     }}
   />
+  <AppInline locale="sv" text="I Brewio har bryggaren och presskannan egna timers." />
 
   <h2>Tumregeln: 60 gram per liter</h2>
   <p>

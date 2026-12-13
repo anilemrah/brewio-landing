@@ -1,0 +1,62 @@
+---
+import { APP_STORE_URL } from '../data/site';
+import home from '../data/i18n/home.json';
+
+/**
+ * A slim App Store card placed right under a calculator, where the visitor has just
+ * got their answer. The bottom-of-page CTA stays; this one catches people before they leave.
+ */
+interface Props {
+  /** One sentence on what Brewio does for this exact task, in the page's language. */
+  text: string;
+  locale?: string;
+}
+
+const { text, locale = 'en' } = Astro.props;
+const sub = (home as Record<string, any>)[locale].cta.title.replaceAll('|', '');
+---
+
+<a href={APP_STORE_URL} class="app-inline" target="_blank" rel="noopener">
+  <img src="/app/icon.png" alt="" width="48" height="48" class="ai-icon" loading="lazy" />
+  <span class="ai-text">
+    <span class="ai-line">{text}</span>
+    <span class="ai-sub">{sub}</span>
+  </span>
+  <img src="/badge-app-store.svg" alt="App Store" width="120" height="40" class="ai-badge" />
+</a>
+
+<style>
+  .app-inline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.9rem 1rem;
+    margin: 1.5rem 0 2.75rem;
+    padding: 1rem 1.25rem;
+    background: var(--sand);
+    border-radius: 16px;
+    color: var(--ink);
+    text-decoration: none;
+    transition: background 0.15s;
+  }
+
+  .app-inline:hover { background: #ECDFCB; }
+
+  /* Sit close to the calculator above, so the card reads as the next step after the result. */
+  :global(.nc-card) + .app-inline { margin-top: -1.25rem; }
+
+  .ai-icon { flex: none; width: 48px; height: 48px; border-radius: 22.5%; box-shadow: 0 1px 2px rgba(28, 26, 23, 0.12); }
+
+  .ai-text { flex: 1 1 0; min-width: 12rem; display: flex; flex-direction: column; gap: 0.15rem; }
+  .ai-line { font-weight: 600; font-size: 1rem; line-height: 1.55; color: var(--ink); }
+  .ai-sub { font-size: 0.88rem; line-height: 1.5; color: var(--ink-2); }
+
+  :global(html[lang="ja"]) .ai-line { word-break: auto-phrase; }
+
+  .ai-badge { flex: none; display: block; height: 40px; width: auto; }
+
+  /* On phones the badge drops under the text, lined up with it rather than the icon. */
+  @media (max-width: 560px) {
+    .ai-badge { margin-left: calc(48px + 1rem); }
+  }
+</style>

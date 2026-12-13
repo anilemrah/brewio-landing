@@ -1,5 +1,6 @@
 ---
 import NativeLayout from '../../layouts/NativeLayout.astro';
+import AppInline from '../../components/AppInline.astro';
 import EspressoDiag from '../../components/native/EspressoDiag.astro';
 ---
 
@@ -11,6 +12,7 @@ import EspressoDiag from '../../components/native/EspressoDiag.astro';
   appNote="In Brewio protokollierst du jeden Bezug mit Dosis, Ausbeute, Zeit und Geschmack. Die Verbesserungstipps schlagen dir die nächste Anpassung vor, und du siehst, bei welcher Bohne welcher Mahlgrad gepasst hat."
 >
   <EspressoDiag />
+  <AppInline locale="de" text="In Brewio protokollierst du jeden Bezug mit Dosis, Ausbeute, Zeit und Geschmack." />
 
   <h2>Die Zielwerte für einen klassischen Espresso</h2>
   <ul>
