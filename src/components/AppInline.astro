@@ -42,6 +42,9 @@ const sub = (home as Record<string, any>)[locale].cta.title.replaceAll('|', '');
 
   .app-inline:hover { background: #ECDFCB; }
 
+  /* Guides underline every link in their content; this card is not a text link. */
+  :global(.guide-content) .app-inline { border-bottom: 0; color: var(--ink); }
+
   /* Sit close to the calculator above, so the card reads as the next step after the result. */
   :global(.nc-card) + .app-inline { margin-top: -1.25rem; }
 
